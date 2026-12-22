@@ -53,10 +53,10 @@ export const metadata: Metadata = {
       'Expert home tutors for school students in ECIL and nearby North East Hyderabad neighborhoods. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
     images: [
       {
-        url: '/images/narendar-logo.png',
-        width: 1200,
-        height: 1200,
-        alt: 'Narendar Home Tuitions logo',
+        url: '/images/narendar-logo-ecil.png',
+        width: 1536,
+        height: 1024,
+        alt: 'Narendar Home Tuitions ECIL logo',
       },
     ],
   },
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     title: 'Narendar Home Tuitions ECIL | Home Tutors in ECIL, Secunderabad',
     description:
       'Home tuition enquiries for school students in ECIL and nearby North East Hyderabad neighborhoods.',
-    images: ['/images/narendar-logo.png'],
+    images: ['/images/narendar-logo-ecil.png'],
   },
   robots: {
     index: true,
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#053067',
+  themeColor: '#002E65',
   width: 'device-width',
   initialScale: 1,
 }
@@ -86,9 +86,9 @@ const jsonLd = {
   '@type': 'LocalBusiness',
   '@id': `${siteUrl}#business`,
   name: 'Narendar Home Tuitions',
-  image: `${siteUrl}/images/narendar-logo.png`,
+  image: `${siteUrl}/images/narendar-logo-ecil.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in ECIL, Secunderabad, including nearby North East Hyderabad neighborhoods.',

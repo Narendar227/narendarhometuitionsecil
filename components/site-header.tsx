@@ -37,14 +37,14 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4 md:h-20 md:px-6 lg:gap-8">
         <Link href="/" className="flex shrink-0 items-center gap-3">
-          <span className="flex size-11 items-center justify-center overflow-hidden rounded-xl bg-card shadow-sm ring-1 ring-border md:size-12">
+          <span className="flex h-11 items-center justify-center overflow-hidden rounded-xl bg-card px-2 shadow-sm ring-1 ring-border md:h-12">
             <Image
-              src="/images/narendar-logo.png"
-              alt={`${BUSINESS_NAME} logo`}
-              width={96}
-              height={96}
+              src="/images/narendar-logo-ecil.png"
+              alt={`${BUSINESS_NAME} ECIL logo`}
+              width={1536}
+              height={1024}
               priority
-              className="size-full object-contain"
+              className="h-9 w-auto object-contain md:h-10"
             />
           </span>
           <span className="leading-tight">

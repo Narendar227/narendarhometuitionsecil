@@ -7,14 +7,14 @@ import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
 
 const FAQS = [
-  { q: 'How can I find a home tutor in ECIL?', a: 'Share the student’s class, board, subjects and preferred locality through our parent enquiry form or by phone. We will review the requirement and discuss suitable tutor options for your home.' },
+  { q: 'How can I find a home tutor in ECIL?', a: 'Share the student’s class, board, subjects and preferred locality through our parent enquiry form or on WhatsApp. We will review the requirement and discuss suitable tutor options for your home.' },
   { q: 'Which classes and subjects are covered?', a: 'We accept enquiries for school classes and commonly requested subjects including mathematics, science, English, social studies and languages. Availability depends on the specific requirement.' },
   { q: 'Do you support CBSE, ICSE and Telangana State Board?', a: 'Yes, we can discuss home tuition requirements for CBSE, ICSE and State Board students and match the request with relevant subject and curriculum experience.' },
   { q: 'Do you provide home tuition in Sainikpuri and A. S. Rao Nagar?', a: 'Families in Sainikpuri, A. S. Rao Nagar, Kapra and Kushaiguda can contact us with their class, subjects and schedule to confirm tutor availability.' },
   { q: 'Can I enquire about tutors near ECIL?', a: 'Yes. Share your locality, class and subjects so we can check tutor availability in ECIL, Neredmet, Sainikpuri and Kushaiguda.' },
   { q: 'How does the tutor-matching process work?', a: 'We first understand the student’s learning goals, subjects, board, schedule and locality. We then use that information to discuss an appropriate tutor profile before classes begin.' },
   { q: 'Is tuition available in nearby ECIL localities?', a: 'We receive enquiries from ECIL, A. S. Rao Nagar, Sainikpuri, Kapra and nearby neighborhoods. Please contact us to confirm current coverage.' },
-  { q: 'How do I contact Narendar Home Tuitions ECIL?', a: 'Call or WhatsApp the number shown on this website, or use the parent enquiry form. Include a preferred callback time and the student’s tuition requirement so we can respond clearly.' },
+  { q: 'How do I contact Narendar Home Tuitions ECIL?', a: 'Message us on WhatsApp using the number shown on this website, or use the parent enquiry form. Include the student’s tuition requirement and preferred timings so we can respond clearly.' },
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {

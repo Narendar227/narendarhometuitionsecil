@@ -130,7 +130,7 @@ This project is proprietary and belongs to Narendar Home Tuitions.
 
 ## Contact
 
-- **WhatsApp**: +91 63022 67422
+- **WhatsApp**: +91 63040 79622
 - **Email**: narendarhometutions@example.com
 - **Website**: narendarhometuitions.com
 

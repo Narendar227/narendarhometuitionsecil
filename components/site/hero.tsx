@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { CheckCircle2, GraduationCap, Star, UserPlus, MessageCircle } from 'lucide-react'
+import { CheckCircle2, GraduationCap, Star, UserPlus } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ScrollReveal } from './scroll-reveal'
 import { WHATSAPP_URL } from './site-data'

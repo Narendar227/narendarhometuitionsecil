@@ -1,7 +1,7 @@
 import { Reveal } from '@/components/reveal'
 import { Button } from '@/components/ui/button'
-import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP } from '@/lib/site'
-import { MessageCircle, Phone } from 'lucide-react'
+import { WHATSAPP } from '@/lib/site'
+import { WhatsAppIcon } from '@/components/site/whatsapp-icon'
 
 export function CtaBand() {
   return (
@@ -26,20 +26,11 @@ export function CtaBand() {
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <Button
-                  render={<a href={PHONE_TEL} />}
+                  render={<a href={WHATSAPP} target="_blank" rel="noopener noreferrer" />}
                   size="lg"
                   className="h-12 gap-2 rounded-full bg-accent px-7 text-base font-semibold text-accent-foreground hover:bg-accent/90"
                 >
-                  <Phone className="size-5" />
-                  Call {PHONE_DISPLAY}
-                </Button>
-                <Button
-                  render={<a href={WHATSAPP} target="_blank" rel="noopener noreferrer" />}
-                  size="lg"
-                  variant="outline"
-                  className="h-12 gap-2 rounded-full border-2 border-primary-foreground/30 bg-transparent px-7 text-base font-semibold text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"
-                >
-                  <MessageCircle className="size-5" />
+                  <WhatsAppIcon className="size-5" />
                   WhatsApp Us
                 </Button>
               </div>
